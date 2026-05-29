@@ -1,0 +1,5 @@
+PECO Component,Description for G-NP Omics Research,Significance for Eligibility
+P (Population/System),"Biological systems exposed to green-synthesized nanoparticles (G-NPs), including bacterial/fungal strains, cancer or non-target mammalian cell lines, or plant/animal models.",Limits the scope to experimental systems investigating nano–bio interactions mechanistically.
+E (Exposure),"Nanoparticles (metallic or metal oxide) synthesized explicitly via biological/green routes such as plant extracts or microbial processes (biosynthesis, biofabrication).","Ensures clear definition of green synthesis, excluding chemical or physical routes."
+C (Comparator),"Experimental controls comparing to chemically synthesized NPs of similar size/composition, ionic metal precursors (Ag+, Cu2+), or unexposed control systems.",Isolates the biological effects attributable to the NP itself versus general metal toxicity.
+O (Outcome),"Mechanistic insights derived from systematic integration of two or more omics datasets (Transcriptomics, Proteomics, Metabolomics).","Ensures inclusion only of studies that perform explicit integrative analysis, providing systems-level insight."

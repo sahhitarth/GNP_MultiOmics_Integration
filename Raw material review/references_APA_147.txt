@@ -1,0 +1,298 @@
+Ammar, N., Kadry, M., Abd Elkarim, A., Ibrahim, R., Sallam, I., El Gendy, A., Afifi, S., Esatbeyoglu, T., Farag, M., Elshamy, A. (2025). <i>Amaranthus spinosus</i> Linn. Extract as an Innovative Strategy to Regulate Biomarkers for Ovarian Hyperthecosis via Circular <scp>RNA</scp> (hsa‐circ‐0001577): Evidence From Biochemical, Metabolomics, Histological, and Phytochemical Profiling. *Food Science &amp; Nutrition*, 13(5), . https://doi.org/10.1002/fsn3.70314
+
+Wang, X., Shafiq, K., Ousley, D., Chigumba, D., Davis, D., McDonough, K., Mydy, L., Sexton, J., Kersten, R. (2025). Large-scale transcriptome mining enables macrocyclic diversification and improved bioactivity of the stephanotic acid scaffold. *Nature Communications*, 16(1), . https://doi.org/10.1038/s41467-025-59428-4
+
+Yang, T., Sha, H., Bi, W., Zeng, J., Su, D. (2025). Transcriptomic and metabolomic analysis of the antibacterial mechanism of sanguinarine against Enterobacter cloacae in vitro. *BMC Microbiology*, 25(1), . https://doi.org/10.1186/s12866-025-03992-8
+
+Gaudry, A., Marcourt, L., Kaiser, M., Flückiger, J., David, B., Grondin, A., Ioset, J., Mäser, P., Queiroz, E., Allard, P., Wolfender, J. (2025). Efficient constitution of a library of rotenoid analogs active against <i>Trypanosoma cruzi</i> from a digitalized plant extract collection. *RSC Advances*, 15(19), 15240-15251. https://doi.org/10.1039/d4ra08652j
+
+Qiu, S., Yang, A., Yang, X., Ni, H., Li, W., Yang, Z., Zeng, H., Wang, Y. (2025). Proteome trade-off between primary and secondary metabolism shapes acid stress induced bacterial exopolysaccharide production. *Metabolic Engineering*, 91(), 254-266. https://doi.org/10.1016/j.ymben.2025.05.002
+
+Peng, X., Zhong, R., Dong, S., Qiu, Y., Shu, G., Huang, S., Liu, T., Yang, Y., Zhang, B. (2025). 18β-Glycyrrhetinic acid from Glycyrrhiza Uralensis protects colonic epithelium in ulcerative colitis by activating Wnt/β-catenin pathway to restore tight junction. *Phytomedicine*, 143(), 156830. https://doi.org/10.1016/j.phymed.2025.156830
+
+Nopkuesuk, N., Klamrak, A., Nabnueangsap, J., Narkpuk, J., Rahman, S., Saengkun, Y., Janpan, P., Soonkum, T., Sitthiwong, P., Jangpromma, N., Kulchat, S., Choowongkomon, K., Patramanon, R., Chaveerach, A., Teeravechyan, S., Daduang, J., Daduang, S. (2025). Hydroethanolic extract of Schinus terebinthifolia as a promising source of anti-influenza agents: Phytochemical profiling, cheminformatics, molecular docking and dynamics simulations. *PLOS One*, 20(6), e0324990. https://doi.org/10.1371/journal.pone.0324990
+
+Jia, M., Luo, J., Bao, Y., Zhang, X., Chai, Y., Li, F., Jiang, S., Xie, Q. (2025). Synergistic effects of compound plant extracts and <i>Lactobacillus plantarum</i> on osteogenesis: prebiotic potential and mechanistic insights from metabolomics and molecular docking. *Journal of the Science of Food and Agriculture*, 105(13), 7004-7018. https://doi.org/10.1002/jsfa.14412
+
+Li, X., Yang, W., Dai, C., Qiu, Z., Luan, X., Zhang, X., Zhang, L. (2025). Integrative multi-Omics and network pharmacology reveal angiogenesis promotion by Quan-Du-Zhong Capsule via VEGFA/PI3K-Akt pathway. *Journal of Ethnopharmacology*, 340(), 119222. https://doi.org/10.1016/j.jep.2024.119222
+
+Klamrak, A., Rahman, S., Nopkuesuk, N., Nabnueangsap, J., Narkpuk, J., Janpan, P., Saengkun, Y., Soonkum, T., Sriburin, S., Teeravechyan, S., Sitthiwong, P., Jangpromma, N., Kulchat, S., Choowongkomon, K., Patramanon, R., Chaveerach, A., Daduang, J., Daduang, S. (2025). Integrative computational analysis of anti-influenza potential in Caesalpinia mimosoides Lamk hydroethanolic extract. *Scientific Reports*, 15(1), . https://doi.org/10.1038/s41598-025-87585-5
+
+Ma, C., Yang, M., Zhou, W., Guo, S., Zhang, H., Gong, J., Zhang, X., Li, F. (2025). The RNA Landscape of In Vivo-Assembled MS2 Virus-Like Particles as mRNA Carriers Reveals RNA Contamination from Host Viruses. *Nano Letters*, 25(8), 3038-3044. https://doi.org/10.1021/acs.nanolett.4c04541
+
+Fang, N., Du, Z., Liu, X., Tian, T., Chai, M., Wang, W., Du, Y., Zhao, S., Timko, M., Xue, Z., Zhang, Z., Zhang, H. (2025). Engineering tobacco for efficient astaxanthin production using a linker-free monocistronic dual-protein expression system and interspecific hybridization method. *Plant Physiology and Biochemistry*, 221(), 109607. https://doi.org/10.1016/j.plaphy.2025.109607
+
+Wu, Z., Yu, L., Hu, Y., Bao, W., Wu, S. (2025). Paeoniflorin Inhibits Porcine Circovirus Type 2 Replication by Inhibiting Autophagy and Targeting AKT/mTOR Signaling. *Veterinary Sciences*, 12(2), 117. https://doi.org/10.3390/vetsci12020117
+
+Santana da Costa, T., Delgado, G., Braga, C., Tasic, L. (2025). Insights into the fungal secretomes and their roles in the formation and stabilization of the biogenic silver nanoparticles. *RSC Advances*, 15(9), 6938-6951. https://doi.org/10.1039/d4ra07962k
+
+Meng, X., Zhong, Y., Kuang, X., Zhang, Y., Yang, L., Cai, Y., Wang, F., He, F., Xie, H., Wang, B., Li, J. (2025). Targeting the STAT3/IL-36G signaling pathway can be a promising approach to treat rosacea. *Journal of Advanced Research*, 71(), 429-440. https://doi.org/10.1016/j.jare.2024.06.013
+
+Liu, T., Dang, J., Zhu, C., Ma, X., Qu, L., Lei, H., Fan, D. (2025). Multi-omics elucidation of recombinant collagen‐mediated modulation of mesenchymal stem cell functions. *Journal of Advanced Research*, (), . https://doi.org/10.1016/j.jare.2025.09.032
+
+Imbimbo, P., Fontanarosa, C., Amoresano, A., Monti, D., Battaglia, G., Nicoletti, M., Spinelli, M., Schaller, G., Rocco, V. (2025). Phytochemical Composition and Antioxidant Activity of a Viscum album Mother Tincture. *Plants*, 14(17), 2762. https://doi.org/10.3390/plants14172762
+
+Johnsson, A., Kolmert, J., Rönnberg, E., Säfholm, J., Al-Ameri, M., Sachs, E., Vali, K., Wheelock, C., Dahlén, S., Nilsson, G. (2025). IgE-activated human lung mast cells preferentially release prostaglandin D2, thromboxane A2, and cysteinyl-leukotrienes. *Journal of Allergy and Clinical Immunology*, (), . https://doi.org/10.1016/j.jaci.2025.07.026
+
+Ma, Y., Kurokawa, R., Huang, C., Sano, R., Demura, T., Ohtani, M. (2025). Salicylic acid–mediated competitive regulation of xylem vessel formation and defense responses in <i>Arabidopsis thaliana</i>. *Plant and Cell Physiology*, 66(9), 1360-1374. https://doi.org/10.1093/pcp/pcaf086
+
+Machado, M., Jacinavicius, F., Médice, R., Dextro, R., Feitosa, A., Weiss, M., Pellegrinetti, T., Cotta, S., Crnkovic, C., Fiore, M. (2025). Genetic and biochemical diversity of terpene biosynthesis in cyanobacterial strains from tropical soda lakes. *Frontiers in Microbiology*, 16(), . https://doi.org/10.3389/fmicb.2025.1582103
+
+Richie Tanner G; Wiechman Hallie; Ingold Carson; Heeren Leah; Kamke Abigail; Pogranichniy Sophia; Monk Kourtney; Summers Trey; Ran Qinghong; Sarkar Soumyadev; Plattner Brandon L; Sidebottom Ashley M; Chang Eugene; Lee Sonny T M (2024). <i>Eubacterium rectale</i> detoxification mechanism increases resilience of the gut environment.. *bioRxiv : the preprint server for biology*.
+
+Ikram, M., Raja, N., Mohamed, A., Mashwani, Z., Omar, A., Gharibi, H., Zubarev, R. (2024). Differential impact of plant-based selenium nanoparticles on physio-biochemical properties, antioxidant defense system and protein regulation in fruits of huanglongbing-infected ‘Kinnow’ mandarin plants. *Frontiers in Plant Science*, 15(), . https://doi.org/10.3389/fpls.2024.1476497
+
+Ge, Y., Xue, Y., Zhao, X., Liu, J., Xing, W., Hu, S., Gao, H. (2024). Antibacterial and antioxidant activities of a novel biosynthesized selenium nanoparticles using Rosa roxburghii extract and chitosan: Preparation, characterization, properties, and mechanisms. *International Journal of Biological Macromolecules*, 254(), 127971. https://doi.org/10.1016/j.ijbiomac.2023.127971
+
+Ullah, A., Yin, X., Naveed, M., Aslam, S., Chan, M., Bo, S., Wang, F., Xu, B., Xu, B., Yu, Z. (2024). Study of selenium enrichment metabolomics in <i>Bacillus subtilis</i> BSN313 via transcriptome analysis. *Biotechnology and Applied Biochemistry*, 71(3), 609-626. https://doi.org/10.1002/bab.2562
+
+Yang, Z., Qiao, Y., Strøbech, E., Morth, J., Walther, G., Jørgensen, T., Lum, K., Peschel, G., Rosenbaum, M., Previtali, V., Clausen, M., Lukassen, M., Gotfredsen, C., Kurzai, O., Weber, T., Ding, L. (2024). Alligamycin A, an antifungal β-lactone spiroketal macrolide from Streptomyces iranensis. *Nature Communications*, 15(1), . https://doi.org/10.1038/s41467-024-53695-3
+
+Lin, J., Monsalvo, I., Kwon, H., Pullano, S., Kovinich, N. (2024). The WRKY Family Transcription Factor GmWRKY72 Represses Glyceollin Phytoalexin Biosynthesis in Soybean. *Plants*, 13(21), 3036. https://doi.org/10.3390/plants13213036
+
+Kumari, S., Chakrabarty, S., Kumar, S., Kumar, S., Agastinose Ronickom, J., Jain, S. (2024). Prioritization before dereplication, an effective strategy to target new metabolites in whole extracts: ghosalin from <i>Murraya paniculata</i> root. *Analytical Methods*, 16(36), 6156-6163. https://doi.org/10.1039/d4ay01359j
+
+Shi, J., Xiong, H., Su, J., Wang, Q., Wang, H., Yang, C., Hu, C., Cui, Z., Liu, L. (2024). Multiomics analyses reveal high yield-related genes in the hypothalamic-pituitary-ovarian/liver axis of chicken. *Poultry Science*, 103(12), 104276. https://doi.org/10.1016/j.psj.2024.104276
+
+Mkolo, N., Naidoo, C., Kadye, R., Obi, C., Iweriebor, B., Olaokun, O., Prinsloo, E., Zubair, M. (2024). Identification of South African Plant-Based Bioactive Compounds as Potential Inhibitors against the SARS-CoV-2 Receptor. *Pharmaceuticals*, 17(7), 821. https://doi.org/10.3390/ph17070821
+
+Stavrakeva, K., Metodieva, K., Benina, M., Bivolarska, A., Dimov, I., Choneva, M., Kokova, V., Alseekh, S., Ivanova, V., Vatov, E., Gechev, T., Mladenova, T., Mladenov, R., Todorov, K., Stoyanov, P., Gyuzeleva, D., Popova, M., Apostolova, E. (2024). Metabolic Composition of Methanolic Extract of the Balkan Endemic Species Micromeria frivaldszkyana (Degen) Velen and Its Anti-Inflammatory Effect on Male Wistar Rats. *International Journal of Molecular Sciences*, 25(10), 5396. https://doi.org/10.3390/ijms25105396
+
+Tamura, K., Chiba, H., Bono, H. (2024). Triterpene RDF: Developing a database of plant enzymes and transcription factors involved in triterpene biosynthesis using the Resource Description Framework. *Plant Biotechnology*, 41(3), 303-308. https://doi.org/10.5511/plantbiotechnology.24.0312c
+
+Li, Y., Yang, J., Zhou, J., Wan, X., Liu, J., Wang, S., Ma, X., Guo, L., Luo, Z. (2024). Multi-omics revealed molecular mechanism of biphenyl phytoalexin formation in response to yeast extract-induced oxidative stress in Sorbus aucuparia suspension cells. *Plant Cell Reports*, 43(3), . https://doi.org/10.1007/s00299-024-03155-5
+
+Abdelgawad, F., El-Hawary, S., El-Kader, E., Alshehri, S., Rabeh, M., El-Mosallamy, A., Salama, A., El Gedaily, R. (2024). Phytochemical Elucidation and Effect of Maesa indica (Roxb.) Sweet on Alleviation of Potassium Dichromate-Induced Pulmonary Damage in Rats. *Plants*, 13(3), 338. https://doi.org/10.3390/plants13030338
+
+Shi, X., Li, X., He, X., Zhang, D., Quan, C., Xiu, Z., Dong, Y. (2024). Chemical Epigenetic Regulation Secondary Metabolites Derived from Aspergillus sydowii DL1045 with Inhibitory Activities for Protein Tyrosine Phosphatases. *Molecules*, 29(3), 670. https://doi.org/10.3390/molecules29030670
+
+Mohammadjani, N., Ashengroph, M., Abdollahzadeh, J. (2024). Untargeted metabolomics and molecular docking studies on green silver nanoparticles synthesized by Sarocladium subulatum: Exploring antibacterial and antioxidant properties. *Chemosphere*, 355(), 141836. https://doi.org/10.1016/j.chemosphere.2024.141836
+
+Santhoshkumar, R., Hima Parvathy, A., Soniya, E. (2024). Biocompatible silver nanoparticles as nanopriming mediators for improved rice germination and root growth: A transcriptomic perspective. *Plant Physiology and Biochemistry*, 210(), 108645. https://doi.org/10.1016/j.plaphy.2024.108645
+
+You, L., Zhong, H., Chen, S., Sun, Y., Wu, G., Zhao, M., Hu, S., Alwathnani, H., Herzberg, M., Qin, S., Rensing, C. (2024). Biosynthesis of silver nanoparticles using Burkholderia contaminans ZCC and mechanistic analysis at the proteome level. *Ecotoxicology and Environmental Safety*, 278(), 116425. https://doi.org/10.1016/j.ecoenv.2024.116425
+
+Deipenbrock, M., Scotti, F., Mo, B., Heinrich, M., Hensel, A. (2021). Seven-day Oral Intake of Orthosiphon stamineus Leaves Infusion Exerts Antiadhesive Ex Vivo Activity Against Uropathogenic E. coli in Urine Samples. *Planta Medica*, 89(08), 778-789. https://doi.org/10.1055/a-1585-6322
+
+Klamrak, A., Nabnueangsap, J., Narkpuk, J., Saengkun, Y., Janpan, P., Nopkuesuk, N., Chaveerach, A., Teeravechyan, S., Rahman, S., Dobutr, T., Sitthiwong, P., Maraming, P., Nualkaew, N., Jangpromma, N., Patramanon, R., Daduang, S., Daduang, J. (2023). Unveiling the Potent Antiviral and Antioxidant Activities of an Aqueous Extract from Caesalpinia mimosoides Lamk: Cheminformatics and Molecular Docking Approaches. *Foods*, 13(1), 81. https://doi.org/10.3390/foods13010081
+
+Georgiou-Siafis, S., Tsiftsoglou, A. (2023). The Key Role of GSH in Keeping the Redox Balance in Mammalian Cells: Mechanisms and Significance of GSH in Detoxification via Formation of Conjugates. *Antioxidants*, 12(11), 1953. https://doi.org/10.3390/antiox12111953
+
+Raoof, G., El‐Anssary, A., Younis, E., Aly, H. (2023). Metabolomic Analysis and <i>in Vitro</i> Investigation of the Biological Properties of a By‐Product Derived from <i>Vicia faba</i>. *Chemistry &amp; Biodiversity*, 20(12), . https://doi.org/10.1002/cbdv.202301095
+
+Alam, M., Kamboj, P., Sarkar, S., Gupta, S., Kasarla, S., Bajpai, S., Kumari, D., Bisht, N., Barge, S., Kashyap, B., Deka, B., Bharadwaj, S., Rahman, S., Dutta, P., Borah, J., Talukdar, N., Kumar, Y., Banerjee, S. (2023). Untargeted metabolomics and phenotype data indicate the therapeutic and prophylactic potential of <i>Lysimachia candida</i> Lindl. towards high-fat high-fructose-induced metabolic syndrome in rats. *Molecular Omics*, 19(10), 787-799. https://doi.org/10.1039/d3mo00104k
+
+Cho, W., Kim, S., Jang, S., Lee, S., Kim, H., Kim, E., Lee, J., Choi, S., Moh, S. (2023). Comparative Analysis of Water Extracts from Roselle (Hibiscus sabdariffa L.) Plants and Callus Cells: Constituents, Effects on Human Skin Cells, and Transcriptome Profiles. *International Journal of Molecular Sciences*, 24(13), 10853. https://doi.org/10.3390/ijms241310853
+
+Durairaj Alwin Beschi; Sivagnanam Ananthi; Monikam Reginald Appavoo; Krishnamoorthy Rajapandiyan; Ahmed Mohammad Z; Alqahtani Ali S; Mydeen Ponnani Kaja (2023). Deregulation of apoptotic proteins by induction of <i>Dendropthae falcata</i> (L.f.) Ettingsh plant extract in breast cancer cells: A proteome-wide analysis.. *Iranian journal of basic medical sciences*.
+
+Gorman, H., Moreau, F., Dufour, A., Chadee, K. (2023). IgGFc-binding protein and MUC2 mucin produced by colonic goblet-like cells spatially interact non-covalently and regulate wound healing. *Frontiers in Immunology*, 14(), . https://doi.org/10.3389/fimmu.2023.1211336
+
+Shibafuji, Y., Nagao, N., Yohda, M. (2023). Cystine and tyrosine feed reduces oxidative and ER stress in CHO cells. *Biotechnology Journal*, 18(7), . https://doi.org/10.1002/biot.202200638
+
+Tinti, L., Cicaloni, V., Nezi, P., Isoldi, G., Etiope, P., Barlozzini, B., Pecorari, R., Salvini, L. (2023). Hydroxyanthracene derivates citotoxicity: A differential evaluation between single molecule and whole plant extract. *Frontiers in Plant Science*, 14(), . https://doi.org/10.3389/fpls.2023.1166075
+
+Łubkowska, B., Czajkowska, E., Stodolna, A., Sroczyński, M., Zylicz-Stachula, A., Sobolewski, I., Skowron, P. (2023). A novel thermostable TP-84 capsule depolymerase: a method for rapid polyethyleneimine processing of a bacteriophage-expressed proteins. *Microbial Cell Factories*, 22(1), . https://doi.org/10.1186/s12934-023-02086-2
+
+Kwon, J., Bae, M., Szamosvári, D., Cassilly, C., Bolze, A., Jackson, D., Xavier, R., Clardy, J. (2023). <i>Collinsella aerofaciens</i> Produces a pH-Responsive Lipid Immunogen. *Journal of the American Chemical Society*, 145(13), 7071-7074. https://doi.org/10.1021/jacs.3c00250
+
+Rodríguez-Banqueri, A., Moliner-Culubret, M., Mendes, S., Guevara, T., Eckhard, U., Gomis-Rüth, F. (2023). Structural insights into latency of the metallopeptidase ulilysin (lysargiNase) and its unexpected inhibition by a sulfonyl–fluoride inhibitor of serine peptidases. *Dalton Transactions*, 52(12), 3610-3622. https://doi.org/10.1039/d3dt00458a
+
+Tola, A., Missihoun, T. (2023). Ammonium sulfate-based prefractionation improved proteome coverage and detection of carbonylated proteins in Arabidopsis thaliana leaf extract. *Planta*, 257(3), . https://doi.org/10.1007/s00425-023-04083-6
+
+Oizumi, H., Sugimura, Y., Totsune, T., Kawasaki, I., Ohshiro, S., Baba, T., Kimpara, T., Sakuma, H., Hasegawa, T., Kawahata, I., Fukunaga, K., Takeda, A. (2022). Plasma sphingolipid abnormalities in neurodegenerative diseases. *PLOS ONE*, 17(12), e0279315. https://doi.org/10.1371/journal.pone.0279315
+
+Shi, X., Sun, Y., Liu, J., Liu, W., Xing, Y., Xiu, Z., Dong, Y. (2022). Metabolomic Strategy to Characterize the Profile of Secondary Metabolites in Aspergillus aculeatus DL1011 Regulated by Chemical Epigenetic Agents. *Molecules*, 28(1), 218. https://doi.org/10.3390/molecules28010218
+
+Deng, H., Kong, Y., Zhu, J., Jiao, X., Tong, Y., Wan, M., Zhao, Y., Lin, S., Ma, Y., Meng, X. (2022). Proteomic analyses revealed the antibacterial mechanism of Aronia melanocarpa isolated anthocyanins against Escherichia coli O157: H7. *Current Research in Food Science*, 5(), 1559-1569. https://doi.org/10.1016/j.crfs.2022.09.017
+
+Miras-Moreno, B., Senizza, B., Regni, L., Tolisano, C., Proietti, P., Trevisan, M., Lucini, L., Rouphael, Y., Del Buono, D. (2022). Biochemical Insights into the Ability of Lemna minor L. Extract to Counteract Copper Toxicity in Maize. *Plants*, 11(19), 2613. https://doi.org/10.3390/plants11192613
+
+Gahramanov, V., Oz, M., Aouizerat, T., Rosenzweig, T., Gorelick, J., Drori, E., Salmon-Divon, M., Sherman, M., Lubin, B. (2022). Integration of the Connectivity Map and Pathway Analysis to Predict Plant Extract’s Medicinal Properties—The Study Case of Sarcopoterium spinosum L.. *Plants*, 11(17), 2195. https://doi.org/10.3390/plants11172195
+
+Platel, R., Lucau-Danila, A., Baltenweck, R., Maia-Grondard, A., Chaveriat, L., Magnin-Robert, M., Randoux, B., Trapet, P., Halama, P., Martin, P., Hilbert, J., Höfte, M., Hugueney, P., Reignault, P., Siah, A. (2022). Bioinspired Rhamnolipid Protects Wheat Against Zymoseptoria tritici Through Mainly Direct Antifungal Activity and Without Major Impact on Leaf Physiology. *Frontiers in Plant Science*, 13(), . https://doi.org/10.3389/fpls.2022.878272
+
+Samy, A., Maher, M., Abdelsalam, N., Badr, E. (2022). SARS-CoV-2 potential drugs, drug targets, and biomarkers: a viral-host interaction network-based analysis. *Scientific Reports*, 12(1), . https://doi.org/10.1038/s41598-022-15898-w
+
+Liu, J., Shi, L., Tuo, X., Ma, X., Hou, X., Jiang, S., Lv, J., Cheng, Y., Guo, D., Han, B. (2022). Preparation, characteristic and anti-inflammatory effect of selenium nanoparticle-enriched probiotic strain Enterococcus durans A8-1. *Journal of Trace Elements in Medicine and Biology*, 74(), 127056. https://doi.org/10.1016/j.jtemb.2022.127056
+
+Geng, A., Chen, S., Ren, L., Zhao, X., Pei, T., Jia, B., Gong, D. (2022). [Retracted] Luteolin Inhibited the Self‐Renewal and Altered the Polarization of Primary Alveolar Macrophages. *Contrast Media &amp; Molecular Imaging*, 2022(1), . https://doi.org/10.1155/2022/3517020
+
+Ye, S., Feng, L., Zhang, S., Lu, Y., Xiang, G., Nian, B., Wang, Q., Zhang, S., Song, W., Yang, L., Liu, X., Feng, B., Zhang, G., Hao, B., Yang, S. (2022). Integrated Metabolomic and Transcriptomic Analysis and Identification of Dammarenediol-II Synthase Involved in Saponin Biosynthesis in Gynostemma longipes. *Frontiers in Plant Science*, 13(), . https://doi.org/10.3389/fpls.2022.852377
+
+Gao, J., Li, T., Jiao, L., Jiang, C., Chen, S., Huang, L., Liu, J. (2022). Metabolome and transcriptome analyses identify the plant immunity systems that facilitate sesquiterpene and lignan biosynthesis in Syringa pinnatifolia Hemsl.. *BMC Plant Biology*, 22(1), . https://doi.org/10.1186/s12870-022-03537-5
+
+Daou, M., Elnaker, N., Ochsenkühn, M., Amin, S., Yousef, A., Yousef, L. (2022). In vitro α-glucosidase inhibitory activity of Tamarix nilotica shoot extracts and fractions. *PLOS ONE*, 17(3), e0264969. https://doi.org/10.1371/journal.pone.0264969
+
+Jeong, Y., Choi, H., Kim, J., Baek, S., You, M., Lee, D., Lim, S., Ha, S. (2022). Overexpression of OsMYBR22/OsRVE1 transcription factor simultaneously enhances chloroplast-dependent metabolites in rice grains. *Metabolic Engineering*, 70(), 89-101. https://doi.org/10.1016/j.ymben.2021.12.014
+
+Tousignant, L., Diaz-Garza, A., Majhi, B., Gélinas, S., Singh, A., Desgagne-Penix, I. (2022). Transcriptome analysis of Leucojum aestivum and identification of genes involved in norbelladine biosynthesis. *Planta*, 255(2), . https://doi.org/10.1007/s00425-021-03741-x
+
+Ramos, M., Ghosson, H., Raviglione, D., Bertrand, C., Salvia, M. (2022). Untargeted metabolomics as a tool to monitor biocontrol product residues' fate on field-treated Prunus persica. *Science of The Total Environment*, 807(), 150717. https://doi.org/10.1016/j.scitotenv.2021.150717
+
+Zhang, D., Li, X., Xie, X., Zheng, W., Li, A., Liu, Y., Liu, X., Zhang, R., Deng, C., Cheng, J., Yang, H., Gong, M. (2021). Exploring the Biological Effect of Biosynthesized Au–Pd Core–Shell Nanoparticles through an Untargeted Metabolomics Approach. *ACS Applied Materials &amp; Interfaces*, 13(50), 59633-59648. https://doi.org/10.1021/acsami.1c14850
+
+Shidoji, Y., Iwao, C. (2021). A rapid increase in lysophospholipids after geranylgeranoic acid treatment in human hepatoma-derived HuH-7 cells revealed by metabolomics analysis. *Biochemistry and Biophysics Reports*, 28(), 101176. https://doi.org/10.1016/j.bbrep.2021.101176
+
+Robinson, K., Yang, Q., Li, H., Zhang, L., Aylward, B., Arsenault, R., Zhang, G. (2021). Butyrate and Forskolin Augment Host Defense, Barrier Function, and Disease Resistance Without Eliciting Inflammation. *Frontiers in Nutrition*, 8(), . https://doi.org/10.3389/fnut.2021.778424
+
+Adejobi, O., Guan, J., Yang, L., Hu, J., Yu, A., Muraguri, S., Liu, A. (2021). Transcriptomic Analyses Shed Light on Critical Genes Associated with Bibenzyl Biosynthesis in Dendrobium officinale. *Plants*, 10(4), 633. https://doi.org/10.3390/plants10040633
+
+Nayim, P., Mbaveng, A., Sanjukta, M., Rikesh, J., Kuete, V., Sudhir, K. (2021). CD24 gene inhibition and TIMP-4 gene upregulation by Imperata cylindrica's root extract prevents metastasis of CaSki cells via inhibiting PI3K/Akt/snail signaling pathway and blocking EMT. *Journal of Ethnopharmacology*, 275(), 114111. https://doi.org/10.1016/j.jep.2021.114111
+
+Jiang, Y., Liu, G., Zhang, W., Zhang, C., Chen, X., Chen, Y., Yu, C., Yu, D., Fu, J., Chen, F. (2021). Biosynthesis and emission of methyl hexanoate, the major constituent of floral scent of a night-blooming water lily Victoria cruziana. *Phytochemistry*, 191(), 112899. https://doi.org/10.1016/j.phytochem.2021.112899
+
+Sun, H., Cui, H., Zhang, J., Kang, J., Wang, Z., Li, M., Yi, F., Yang, Q., Long, R. (2021). Gibberellins Inhibit Flavonoid Biosynthesis and Promote Nitrogen Metabolism in Medicago truncatula. *International Journal of Molecular Sciences*, 22(17), 9291. https://doi.org/10.3390/ijms22179291
+
+Heishima, K., Sugito, N., Soga, T., Nishikawa, M., Ito, Y., Honda, R., Kuranaga, Y., Sakai, H., Ito, R., Nakagawa, T., Ueda, H., Akao, Y. (2021). Petasin potently inhibits mitochondrial complex I–based metabolism that supports tumor growth and metastasis. *Journal of Clinical Investigation*, 131(17), . https://doi.org/10.1172/JCI139933
+
+Majewski, G., Singh, S., Bojanowski, K. (2021). Olive leaf‐derived PPAR agonist complex induces collagen IV synthesis in human skin models. *International Journal of Cosmetic Science*, 43(6), 662-676. https://doi.org/10.1111/ics.12742
+
+Chi, X., Li, X., Hou, X., Guo, S., Hu, X. (2021). Facile Bioself-Assembled Crystals in Plants Promote Photosynthesis and Salt Stress Resistance. *ACS Nano*, 15(3), 5165-5177. https://doi.org/10.1021/acsnano.0c10351
+
+Spina, R., Saliba, S., Dupire, F., Ptak, A., Hehn, A., Piutti, S., Poinsignon, S., Leclerc, S., Bouguet-Bonnet, S., Laurain-Mattar, D. (2021). Molecular Identification of Endophytic Bacteria in Leucojum aestivum In Vitro Culture, NMR-Based Metabolomics Study and LC-MS Analysis Leading to Potential Amaryllidaceae Alkaloid Production. *International Journal of Molecular Sciences*, 22(4), 1773. https://doi.org/10.3390/ijms22041773
+
+Lu, Y., Dai, W., Huang, J., Chen, X., Yao, Y. (2021). A Biomimetic Glue Protein Modulates Hepatic Gene Expression. *Macromolecular Bioscience*, 21(3), . https://doi.org/10.1002/mabi.202000303
+
+Pal, A., Sengupta, S., Kundu, R. (2021). Tiliacora racemosa leaves induce oxidative stress mediated DNA damage leading to G2/M phase arrest and apoptosis in cervical cancer cells SiHa. *Journal of Ethnopharmacology*, 269(), 113686. https://doi.org/10.1016/j.jep.2020.113686
+
+Zhang, P., Xin, Y., Zhong, X., Yan, Z., Jin, Y., Yan, M., Liu, T. (2021). Integrated effects of Ulva prolifera bloom and decay on nutrients inventory and cycling in marginal sea of China. *Chemosphere*, 264(), 128389. https://doi.org/10.1016/j.chemosphere.2020.128389
+
+Fu, L., Li, Q., Chen, C., Zhang, Y., Liu, Y., Xu, L., Zhou, Y., Li, C., Zhou, D., Rittmann, B. (2021). Benzoic and salicylic acid are the signaling molecules of Chlorella cells for improving cell growth. *Chemosphere*, 265(), 129084. https://doi.org/10.1016/j.chemosphere.2020.129084
+
+Cvetković, M., Damjanović, A., Stanojković, T., Đorđević, I., Tešević, V., Milosavljević, S., Gođevac, D. (2020). Integration of dry-column flash chromatography with NMR and FTIR metabolomics to reveal cytotoxic metabolites from Amphoricarpos autariatus. *Talanta*, 206(), 120248. https://doi.org/10.1016/j.talanta.2019.120248
+
+Soliman, S., Alhamidi, T., Abdin, S., Almehdi, A., Semreen, M., Alhumaidi, R., Shakartalla, S., Haider, M., Husseiny, M., Omar, H. (2020). Effective targeting of breast cancer cells (MCF7) via novel biogenic synthesis of gold nanoparticles using cancer-derived metabolites. *PLOS ONE*, 15(10), e0240156. https://doi.org/10.1371/journal.pone.0240156
+
+Yang, M., Liu, G., Yamamura, Y., Chen, F., Fu, J. (2020). Divergent Evolution of the Diterpene Biosynthesis Pathway in Tea Plants (<i>Camellia sinensis</i>) Caused by Single Amino Acid Variation of <i>ent</i>-Kaurene Synthase. *Journal of Agricultural and Food Chemistry*, 68(37), 9930-9939. https://doi.org/10.1021/acs.jafc.0c03488
+
+Nhu, T., Bich Hang, B., Cornet, V., Oger, M., Bach, L., Anh Dao, N., Thanh Huong, D., Quetin-Leclercq, J., Scippo, M., Phuong, N., Kestemont, P. (2020). Single or Combined Dietary Supply of Psidium guajava and Phyllanthus amarus Extracts Differentially Modulate Immune Responses and Liver Proteome in Striped Catfish (Pangasianodon hyphophthalmus). *Frontiers in Immunology*, 11(), . https://doi.org/10.3389/fimmu.2020.00797
+
+Zhao, X., Chen, L., Wu, J., He, Y., Yang, H. (2020). Elucidating antimicrobial mechanism of nisin and grape seed extract against Listeria monocytogenes in broth and on shrimp through NMR-based metabolomics approach. *International Journal of Food Microbiology*, 319(), 108494. https://doi.org/10.1016/j.ijfoodmicro.2019.108494
+
+Hebel-Gerber, S., García-Cancino, A., Urbina, A., Simirgiotis, M., Echeverría, J., Bustamante-Salazar, L., Sáez-Carrillo, K., Alarcón, J., Pastene-Navarrete, E. (2021). Chilean Rhubarb, Gunnera tinctoria (Molina) Mirb. (Gunneraceae): UHPLC-ESI-Orbitrap-MS Profiling of Aqueous Extract and its Anti-Helicobacter pylori Activity. *Frontiers in Pharmacology*, 11(), . https://doi.org/10.3389/fphar.2020.583961
+
+Ren, Y., Jin, J., Zheng, M., Yang, Q., Xing, F. (2020). Ethanol Inhibits Aflatoxin B1 Biosynthesis in Aspergillus flavus by Up-Regulating Oxidative Stress-Related Genes. *Frontiers in Microbiology*, 10(), . https://doi.org/10.3389/fmicb.2019.02946
+
+Mishra, A., Kocábek, T., Sukumari Nath, V., Awasthi, P., Shrestha, A., Kumar Killi, U., Jakse, J., Patzak, J., Krofta, K., Matoušek, J. (2019). Dissection of Dynamic Transcriptome Landscape of Leaf, Bract, and Lupulin Gland in Hop (Humulus lupulus L.). *International Journal of Molecular Sciences*, 21(1), 233. https://doi.org/10.3390/ijms21010233
+
+Doppler, M., Kluger, B., Bueschl, C., Steiner, B., Buerstmayr, H., Lemmens, M., Krska, R., Adam, G., Schuhmacher, R. (2019). Stable Isotope-Assisted Plant Metabolomics: Investigation of Phenylalanine-Related Metabolic Response in Wheat Upon Treatment With the Fusarium Virulence Factor Deoxynivalenol. *Frontiers in Plant Science*, 10(), . https://doi.org/10.3389/fpls.2019.01137
+
+Meng, X., Li, Y., Zhou, T., Sun, W., Shan, X., Gao, X., Wang, L. (2019). Functional Differentiation of Duplicated Flavonoid 3-O-Glycosyltransferases in the Flavonol and Anthocyanin Biosynthesis of Freesia hybrida. *Frontiers in Plant Science*, 10(), . https://doi.org/10.3389/fpls.2019.01330
+
+Peeler, J., Weerapana, E. (2019). Chemical Biology Approaches to Interrogate the Selenoproteome. *Accounts of Chemical Research*, 52(10), 2832-2840. https://doi.org/10.1021/acs.accounts.9b00379
+
+Beydokhti, S., Stork, C., Dobrindt, U., Hensel, A. (2019). Orthosipon stamineus extract exerts inhibition of bacterial adhesion and chaperon-usher system of uropathogenic Escherichia coli—a transcriptomic study. *Applied Microbiology and Biotechnology*, 103(20), 8571-8584. https://doi.org/10.1007/s00253-019-10120-w
+
+He, M., Grkovic, T., Evans, J., Thornburg, C., Akee, R., Thompson, J., Whitt, J., Harris, M., Loyal, J., Britt, J., Jia, L., White, J., Newman, D., O'Keefe, B. (2019). The NCI library of traditional Chinese medicinal plant extracts – Preliminary assessment of the NCI-60 activity and chemical profiling of selected species. *Fitoterapia*, 137(), 104285. https://doi.org/10.1016/j.fitote.2019.104285
+
+Su, N., Wu, Q., Chen, H., Huang, Y., Zhu, Z., Chen, Y., Cui, J. (2019). Hydrogen gas alleviates toxic effects of cadmium in Brassica campestris seedlings through up-regulation of the antioxidant capacities: Possible involvement of nitric oxide. *Environmental Pollution*, 251(), 45-55. https://doi.org/10.1016/j.envpol.2019.03.094
+
+Iqbal, M., Raja, N., Mashwani, Z., Wattoo, F., Hussain, M., Ejaz, M., Saira, H. (2018). Assessment of AgNPs exposure on physiological and biochemical changes and antioxidative defence system in wheat (
+                    <i>Triticum aestivum</i>
+                    L) under heat stress. *IET Nanobiotechnology*, 13(2), 230-236. https://doi.org/10.1049/iet-nbt.2018.5041
+
+Bigdeli, R., Shahnazari, M., Panahnejad, E., Cohan, R., Dashbolaghi, A., Asgary, V. (2019). Cytotoxic and apoptotic properties of silver chloride nanoparticles synthesized using
+                    <i>Escherichia coli</i>
+                    cell-free supernatant on human breast cancer MCF 7 cell line. *Artificial Cells, Nanomedicine, and Biotechnology*, 47(1), 1603-1609. https://doi.org/10.1080/21691401.2019.1604533
+
+Liu, S., Zheng, X., Pan, J., Peng, L., Cheng, C., Wang, X., Zhao, C., Zhang, Z., Lin, Y., XuHan, X., Lai, Z. (2019). RNA-sequencing analysis reveals betalains metabolism in the leaf of Amaranthus tricolor L.. *PLOS ONE*, 14(4), e0216001. https://doi.org/10.1371/journal.pone.0216001
+
+You, L., Pan, D., Chen, N., Lin, W., Chen, Q., Rensing, C., Zhou, S. (2019). Extracellular electron transfer of Enterobacter cloacae SgZ-5T via bi-mediators for the biorecovery of palladium as nanorods. *Environment International*, 123(), 1-9. https://doi.org/10.1016/j.envint.2018.11.018
+
+Panossian, A., Seo, E., Efferth, T. (2019). Effects of anti-inflammatory and adaptogenic herbal extracts on gene expression of eicosanoids signaling pathways in isolated brain cells. *Phytomedicine*, 60(), 152881. https://doi.org/10.1016/j.phymed.2019.152881
+
+Liu, G., Fu, J. (2018). Squalene synthase cloning and functional identification in wintersweet plant (Chimonanthus zhejiangensis). *Botanical Studies*, 59(1), . https://doi.org/10.1186/s40529-018-0246-6
+
+Shin, S., Jeon, J., Jeong, S., Kim, J., Park, D., Shin, Y., Oh, H. (2018). A plant diterpene counteracts juvenile hormone-mediated gene regulation during Drosophila melanogaster larval development. *PLOS ONE*, 13(7), e0200706. https://doi.org/10.1371/journal.pone.0200706
+
+Gurunathan, S., Qasim, M., Park, C., Yoo, H., Kim, J., Hong, K. (2018). Cytotoxic Potential and Molecular Pathway Analysis of Silver Nanoparticles in Human Colon Cancer Cells HCT116. *International Journal of Molecular Sciences*, 19(8), 2269. https://doi.org/10.3390/ijms19082269
+
+Mochimaru, T., Fukunaga, K., Miyata, J., Matsusaka, M., Masaki, K., Kabata, H., Ueda, S., Suzuki, Y., Goto, T., Urabe, D., Inoue, M., Isobe, Y., Arita, M., Betsuyaku, T. (2017). 12‐OH‐17,18‐Epoxyeicosatetraenoic acid alleviates eosinophilic airway inflammation in murine lungs. *Allergy*, 73(2), 369-378. https://doi.org/10.1111/all.13297
+
+Mudau, S., Steenkamp, P., Piater, L., De Palma, M., Tucci, M., Madala, N., Dubery, I. (2018). Metabolomics-guided investigations of unintended effects of the expression of the hydroxycinnamoyl quinate hydroxycinnamoyltransferase (hqt1) gene from Cynara cardunculus var. scolymus in Nicotiana tabacum cell cultures. *Plant Physiology and Biochemistry*, 127(), 287-298. https://doi.org/10.1016/j.plaphy.2018.04.005
+
+Wang, W., Zhou, Y., Wu, Y., Dai, X., Liu, Y., Qian, Y., Li, M., Jiang, X., Wang, Y., Gao, L., Xia, T. (2018). Insight into Catechins Metabolic Pathways of <i>Camellia sinensis</i> Based on Genome and Transcriptome Analysis. *Journal of Agricultural and Food Chemistry*, 66(16), 4281-4293. https://doi.org/10.1021/acs.jafc.8b00946
+
+Kim, O., Um, Y., Jin, M., Kim, J., Hegebarth, D., Busta, L., Racovita, R., Jetter, R. (2018). A Novel Multifunctional C-23 Oxidase, CYP714E19, is Involved in Asiaticoside Biosynthesis. *Plant and Cell Physiology*, 59(6), 1200-1213. https://doi.org/10.1093/pcp/pcy055
+
+Clevenger, K., Ye, R., Bok, J., Thomas, P., Islam, M., Miley, G., Robey, M., Chen, C., Yang, K., Swyers, M., Wu, E., Gao, P., Wu, C., Keller, N., Kelleher, N. (2018). Interrogation of Benzomalvin Biosynthesis Using Fungal Artificial Chromosomes with Metabolomic Scoring (FAC-MS): Discovery of a Benzodiazepine Synthase Activity. *Biochemistry*, 57(23), 3237-3243. https://doi.org/10.1021/acs.biochem.8b00076
+
+Carrola, J., Pinto, R., Nasirpour, M., Freire, C., Gil, A., Santos, C., Oliveira, H., Duarte, I. (2018). NMR Metabolomics Reveals Metabolism-Mediated Protective Effects in Liver (HepG2) Cells Exposed to Subtoxic Levels of Silver Nanoparticles. *Journal of Proteome Research*, 17(4), 1636-1646. https://doi.org/10.1021/acs.jproteome.7b00905
+
+Sepúlveda-Cisternas, I., Lozano Aguirre, L., Fuentes Flores, A., Vásquez Solis de Ovando, I., García-Angulo, V. (2018). Transcriptomics reveals a cross-modulatory effect between riboflavin and iron and outlines responses to riboflavin biosynthesis and uptake in Vibrio cholerae. *Scientific Reports*, 8(1), . https://doi.org/10.1038/s41598-018-21302-3
+
+Zhang, K., Tan, X., Li, Y., Liang, G., Ning, Z., Ma, Y., Li, Y. (2018). Transcriptional profiling analysis of Zearalenone-induced inhibition proliferation on mouse thymic epithelial cell line 1. *Ecotoxicology and Environmental Safety*, 153(), 135-141. https://doi.org/10.1016/j.ecoenv.2018.01.005
+
+Heskes, A., Sundram, T., Boughton, B., Jensen, N., Hansen, N., Crocoll, C., Cozzi, F., Rasmussen, S., Hamberger, B., Hamberger, B., Staerk, D., Møller, B., Pateraki, I. (2018). Biosynthesis of bioactive diterpenoids in the medicinal plant <i>Vitex agnus‐castus</i>. *The Plant Journal*, 93(5), 943-958. https://doi.org/10.1111/tpj.13822
+
+Xu, J., Xu, Y., Chu, X., Tan, M., Ye, B. (2018). Protein Acylation Affects the Artificial Biosynthetic Pathway for Pinosylvin Production in Engineered <i>E. coli</i>. *ACS Chemical Biology*, 13(5), 1200-1208. https://doi.org/10.1021/acschembio.7b01068
+
+Zhou, W., Huang, Q., Wu, X., Zhou, Z., Ding, M., Shi, M., Huang, F., Li, S., Wang, Y., Kai, G. (2017). Comprehensive transcriptome profiling of Salvia miltiorrhiza for discovery of genes associated with the biosynthesis of tanshinones and phenolic acids. *Scientific Reports*, 7(1), . https://doi.org/10.1038/s41598-017-10215-2
+
+Hu, J., Lei, P., Mohsin, A., Liu, X., Huang, M., Li, L., Hu, J., Hang, H., Zhuang, Y., Guo, M. (2017). Mixomics analysis of Bacillus subtilis: effect of oxygen availability on riboflavin production. *Microbial Cell Factories*, 16(1), . https://doi.org/10.1186/s12934-017-0764-z
+
+Nicolás Carcelén, J., Marchante-Gayón, J., González, P., Valledor, L., Cañal, M., Alonso, J. (2017). A cost-effective approach to produce 15N-labelled amino acids employing Chlamydomonas reinhardtii CC503. *Microbial Cell Factories*, 16(1), . https://doi.org/10.1186/s12934-017-0759-9
+
+Iijima, M., Munakata, R., Takahashi, H., Kenmoku, H., Nakagawa, R., Kodama, T., Asakawa, Y., Abe, I., Yazaki, K., Kurosaki, F., Taura, F. (2017). Identification and Characterization of Daurichromenic Acid Synthase Active in Anti-HIV Biosynthesis. *Plant Physiology*, 174(4), 2213-2230. https://doi.org/10.1104/pp.17.00586
+
+Nawrot, R., Józefiak, D., Sip, A., Kuźma, D., Musidlak, O., Goździcka-Józefiak, A. (2017). Isolation and characterization of a non-specific lipid transfer protein from Chelidonium majus L. latex. *International Journal of Biological Macromolecules*, 104(), 554-563. https://doi.org/10.1016/j.ijbiomac.2017.06.057
+
+Kumar, V., Bansal, A., Chauhan, R. (2017). Modular Design of Picroside-II Biosynthesis Deciphered through NGS Transcriptomes and Metabolic Intermediates Analysis in Naturally Variant Chemotypes of a Medicinal Herb, Picrorhiza kurroa. *Frontiers in Plant Science*, 8(), . https://doi.org/10.3389/fpls.2017.00564
+
+Ciura, J., Szeliga, M., Grzesik, M., Tyrka, M. (2017). Next-generation sequencing of representational difference analysis products for identification of genes involved in diosgenin biosynthesis in fenugreek (Trigonella foenum-graecum). *Planta*, 245(5), 977-991. https://doi.org/10.1007/s00425-017-2657-0
+
+Ye, J., Wang, J., Li, Q., Dong, X., Ge, W., Chen, Y., Jiang, X., Liu, H., Jiang, H., Wang, X. (2016). Rapid and accurate tumor-target bio-imaging through specific in vivo biosynthesis of a fluorescent europium complex. *Biomaterials Science*, 4(4), 652-660. https://doi.org/10.1039/c5bm00528k
+
+Keeling, C., Li, M., Sandhu, H., Henderson, H., Yuen, M., Bohlmann, J. (2016). Quantitative metabolome, proteome and transcriptome analysis of midgut and fat body tissues in the mountain pine beetle, Dendroctonus ponderosae Hopkins, and insights into pheromone biosynthesis. *Insect Biochemistry and Molecular Biology*, 70(), 170-183. https://doi.org/10.1016/j.ibmb.2016.01.002
+
+Ogo, Y., Mori, T., Nakabayashi, R., Saito, K., Takaiwa, F. (2015). Transgenic rice seed expressing flavonoid biosynthetic genes accumulate glycosylated and/or acylated flavonoids in protein bodies. *Journal of Experimental Botany*, 67(1), 95-106. https://doi.org/10.1093/jxb/erv429
+
+Nawrot, R., Barylski, J., Lippmann, R., Altschmied, L., Mock, H. (2016). Combination of transcriptomic and proteomic approaches helps to unravel the protein composition of Chelidonium majus L. milky sap. *Planta*, 244(5), 1055-1064. https://doi.org/10.1007/s00425-016-2566-7
+
+Tran, H., Márton, M., Herz, C., Maul, R., Baldermann, S., Schreiner, M., Lamy, E. (2016). Nasturtium (Indian cress, Tropaeolum majus nanum) dually blocks the COX and LOX pathway in primary human immune cells. *Phytomedicine*, 23(6), 611-620. https://doi.org/10.1016/j.phymed.2016.02.025
+
+Hasunuma, T., Matsuda, M., Kondo, A. (2016). Improved sugar-free succinate production by Synechocystis sp. PCC 6803 following identification of the limiting steps in glycogen catabolism. *Metabolic Engineering Communications*, 3(), 130-141. https://doi.org/10.1016/j.meteno.2016.04.003
+
+Yulianto, W., Andarwulan, N., Giriwono, P., Pamungkas, J. (2016). HPLC-based metabolomics to identify cytotoxic compounds from Plectranthus amboinicus (Lour.) Spreng against human breast cancer MCF-7Cells. *Journal of Chromatography B*, 1039(), 28-34. https://doi.org/10.1016/j.jchromb.2016.10.024
+
+Parandhaman, T., Das, A., Ramalingam, B., Samanta, D., Sastry, T., Mandal, A., Das, S. (2015). Antimicrobial behavior of biosynthesized silica–silver nanocomposite for water disinfection: A mechanistic perspective. *Journal of Hazardous Materials*, 290(), 117-126. https://doi.org/10.1016/j.jhazmat.2015.02.061
+
+van der Wel, T., Janssen, F., Baggelaar, M., Deng, H., den Dulk, H., Overkleeft, H., van der Stelt, M. (2015). A natural substrate-based fluorescence assay for inhibitor screening on diacylglycerol lipase α. *Journal of Lipid Research*, 56(4), 927-935. https://doi.org/10.1194/jlr.D056390
+
+Deng, B., Wang, C., Arnardottir, H., Li, Y., Cheng, C., Dalli, J., Serhan, C. (2014). Maresin Biosynthesis and Identification of Maresin 2, a New Anti-Inflammatory and Pro-Resolving Mediator from Human Macrophages. *PLoS ONE*, 9(7), e102362. https://doi.org/10.1371/journal.pone.0102362
+
+Toshima, E., Nanjo, Y., Komatsu, S., Abe, T., Matsuura, H., Takahashi, K. (2014). Proteomic analysis of<i>Physcomitrella patens</i>treated with 12-oxo-phytodienoic acid, an important oxylipin in plants. *Bioscience, Biotechnology, and Biochemistry*, 78(6), 946-953. https://doi.org/10.1080/09168451.2014.912112
+
+Pessione, A., Zapponi, M., Mandili, G., Fattori, P., Mangiapane, E., Mazzoli, R., Pessione, E. (2014). Enantioselective lactic acid production by an Enterococcus faecium strain showing potential in agro-industrial waste bioconversion: Physiological and proteomic studies. *Journal of Biotechnology*, 173(), 31-40. https://doi.org/10.1016/j.jbiotec.2014.01.014
+
+Hosseinzadeh, H., Mehri, S., Heshmati, A., Ramezani, M., Sahebkar, A., Abnous, K. (2014). Proteomic screening of molecular targets of crocin. *DARU Journal of Pharmaceutical Sciences*, 22(1), . https://doi.org/10.1186/2008-2231-22-5
+
+Khandakar, J., Haraguchi, I., Yamaguchi, K., Kitamura, Y. (2013). A small-scale proteomic approach reveals a survival strategy, including a reduction in alkaloid biosynthesis, in Hyoscyamus albus roots subjected to iron deficiency. *Frontiers in Plant Science*, 4(), . https://doi.org/10.3389/fpls.2013.00331
+
+Tatsukami, Y., Nambu, M., Morisaka, H., Kuroda, K., Ueda, M. (2013). Disclosure of the differences of Mesorhizobium loti under the free-living and symbiotic conditions by comparative proteome analysis without bacteroid isolation. *BMC Microbiology*, 13(1), . https://doi.org/10.1186/1471-2180-13-180
+
+Hasunuma, T., Kikuyama, F., Matsuda, M., Aikawa, S., Izumi, Y., Kondo, A. (2013). Dynamic metabolic profiling of cyanobacterial glycogen biosynthesis under conditions of nitrate depletion. *Journal of Experimental Botany*, 64(10), 2943-2954. https://doi.org/10.1093/jxb/ert134
+
+Karthik, D., Ilavenil, S., Kaleeswaran, B., Sunil, S., Ravikumar, S. (2012). Proteomic Analysis of Plasma Proteins in Diabetic Rats by 2D Electrophoresis and MALDI-TOF-MS. *Applied Biochemistry and Biotechnology*, 166(6), 1507-1519. https://doi.org/10.1007/s12010-012-9544-8
+
+Serhan, C., Dalli, J., Karamnov, S., Choi, A., Park, C., Xu, Z., Ji, R., Zhu, M., Petasis, N. (2012). Macrophage proresolving mediator maresin 1 stimulates tissue regeneration and controls pain. *The FASEB Journal*, 26(4), 1755-1765. https://doi.org/10.1096/fj.11-201442
+
+Soga, T., Sugimoto, M., Honma, M., Mori, M., Igarashi, K., Kashikura, K., Ikeda, S., Hirayama, A., Yamamoto, T., Yoshida, H., Otsuka, M., Tsuji, S., Yatomi, Y., Sakuragawa, T., Watanabe, H., Nihei, K., Saito, T., Kawata, S., Suzuki, H., Tomita, M., Suematsu, M. (2011). Serum metabolomics reveals γ-glutamyl dipeptides as biomarkers for discrimination among different forms of liver disease. *Journal of Hepatology*, 55(4), 896-905. https://doi.org/10.1016/j.jhep.2011.01.031
+
+Löhr, G., Beikler, T., Podbielski, A., Standar, K., Redanz, S., Hensel, A. (2010). Polyphenols from Myrothamnus flabellifolia Welw. inhibit in vitro adhesion of Porphyromonas gingivalis and exert anti-inflammatory cytoprotective effects in KB cells. *Journal of Clinical Periodontology*, 38(5), 457-469. https://doi.org/10.1111/j.1600-051X.2010.01654.x
+
+Broberg, C., Clark, D. (2010). Shotgun proteomics of Xanthobacter autotrophicus Py2 reveals proteins specific to growth on propylene. *Archives of Microbiology*, 192(11), 945-957. https://doi.org/10.1007/s00203-010-0623-3
+
+SERHAN, C. (2009). Systems approach to inflammation resolution: identification of novel anti-inflammatory and pro-resolving mediators. *Journal of Thrombosis and Haemostasis*, 7(), 44-48. https://doi.org/10.1111/j.1538-7836.2009.03396.x
+
+Ritsema Tita; Joore Jos; van Workum Wilbert; Pieterse Corné M J (2007). Kinome profiling of Arabidopsis using arrays of kinase consensus substrates.. *Plant methods*.
+
+Mattinen, L., Nissinen, R., Riipi, T., Kalkkinen, N., Pirhonen, M. (2007). Host‐extract induced changes in the secretome of the plant pathogenic bacterium <b><i>Pectobacterium atrosepticum</i></b>. *PROTEOMICS*, 7(19), 3527-3537. https://doi.org/10.1002/pmic.200600759
+
+Simon, G., Cravatt, B. (2006). Endocannabinoid Biosynthesis Proceeding through Glycerophospho-N-acyl Ethanolamine and a Role for α/β-Hydrolase 4 in This Pathway. *Journal of Biological Chemistry*, 281(36), 26465-26472. https://doi.org/10.1074/jbc.M604660200
+
+Naderi-Kalali, B., Allameh, A., Rasaee, M., Bach, H., Behechti, A., Doods, K., Kettrup, A., Schramm, K. (2005). Suppressive effects of caraway (Carum carvi) extracts on 2, 3, 7, 8-tetrachloro-dibenzo-p-dioxin-dependent gene expression of cytochrome P450 1A1 in the rat H4IIE cells. *Toxicology in Vitro*, 19(3), 373-377. https://doi.org/10.1016/j.tiv.2004.11.003
+
+Kazemi‐Pour, N., Condemine, G., Hugouvieux‐Cotte‐Pattat, N. (2004). The secretome of the plant pathogenic bacterium <b><i>Erwinia chrysanthemi</i></b>. *PROTEOMICS*, 4(10), 3177-3186. https://doi.org/10.1002/pmic.200300814
+
